@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Smart Daily Expense Tracker</title>
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --accent: #0d8a5f;
+      --accent-soft: #e6f4ee;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1215;
+        --surface: #131c21;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --border: #24323a;
+        --accent: #34d399;
+        --accent-soft: #103227;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    p, li {
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.93rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 22px 18px;
+      }
+      h1 {
+        font-size: 1.55rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <span class="badge">Google Play Privacy Policy</span>
+      <h1>Privacy Policy for Smart Daily Expense Tracker</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 8, 2026 &nbsp;|&nbsp;
+        <strong>Package Name:</strong> <code>com.aistudio.smartdaily.expzqx</code><br />
+        <strong>Developer Contact:</strong> <a href="mailto:amitmanandhar2020@gmail.com">amitmanandhar2020@gmail.com</a>
+      </p>
+    </header>
+
+    <div class="callout">
+      <strong>Summary:</strong> Your income, expenses, budgets, savings goals, categories, and financial notes are stored
+      <strong>locally on your device</strong>. We do not sell your personal data, and your financial ledger is never
+      shared with advertising networks.
+    </div>
+
+    <h2>1. Information We Store Locally on Your Device</h2>
+    <p>
+      Smart Daily Expense Tracker is an offline-first personal finance application. When you use the app, the following
+      records are stored locally on your device using Android Room (SQLite) and Jetpack DataStore:
+    </p>
+    <ul>
+      <li><strong>Financial Entries:</strong> Income and expense amounts, transaction types, categories, payment methods, dates, descriptions, and optional notes.</li>
+      <li><strong>Planning Data:</strong> Monthly budgets, warning thresholds, recurring schedules, and savings goal progress.</li>
+      <li><strong>App Preferences:</strong> Preferred currency code, opening balance, theme accent, dark/light mode, date format, language preference, and reminder settings.</li>
+      <li><strong>Exports &amp; Backups:</strong> CSV reports, PDF financial statements, and JSON database backups created voluntarily by you via Android's document picker or share menu.</li>
+    </ul>
+    <p>
+      The developer does not host remote databases containing your personal financial ledger and cannot view or access
+      your locally stored transactions.
+    </p>
+
+    <h2>2. Advertising &amp; Consent (Free Edition)</h2>
+    <p>
+      To keep essential daily expense tracking free for everyone, the Free edition displays banner, interstitial,
+      and optional user-initiated rewarded advertisements using the <strong>Google Mobile Ads SDK (AdMob)</strong>
+      and <strong>Google User Messaging Platform (UMP)</strong>.
+    </p>
+    <ul>
+      <li><strong>Data Processed by Google AdMob:</strong> AdMob may automatically collect device identifiers (such as the Android Advertising ID), IP address (for coarse/approximate geographic region), app interactions, ad impressions, and crash/diagnostic performance metrics.</li>
+      <li><strong>Financial Data Isolation:</strong> Your transactions, balances, categories, notes, and budgets are never passed to Google AdMob or any ad network.</li>
+      <li><strong>Ad-Free Premium Users:</strong> Users with an active verified Premium entitlement do not initialize or display advertisements.</li>
+      <li><strong>Privacy Choices &amp; Consent:</strong> Where required (including the EEA, UK, and applicable jurisdictions), UMP prompts for your ad consent preferences. You can review or update consent anytime inside the app at <strong>Settings &gt; Ad Privacy &amp; Consent Options</strong>, or reset/limit ad personalization in your Android device settings.</li>
+    </ul>
+    <p>
+      Learn more about how Google processes data in advertising:
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a> and
+      <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google Uses Information from Partner Apps</a>.
+    </p>
+
+    <h2>3. Premium Purchases, Subscriptions &amp; Payment Verification</h2>
+    <p>
+      Optional Premium subscriptions (Monthly or Annual) and Lifetime upgrades are processed through
+      <strong>Google Play Billing</strong> or an authorized external payment provider/Merchant-of-Record when configured.
+    </p>
+    <ul>
+      <li><strong>No Card Storage:</strong> Smart Daily Expense Tracker never asks for, collects, or stores credit card numbers, debit card details, or bank account credentials inside the app.</li>
+      <li><strong>Purchase Verification:</strong> To confirm subscriptions, renewals, cancellations, refunds, or purchase restorations, the app exchanges only non-sensitive purchase metadata (such as product ID, subscription status, expiry timestamp, and a hashed purchase token/reference) with the configured verification service.</li>
+      <li><strong>Subscription Management:</strong> Subscriptions can be managed or canceled anytime via <strong>Manage Subscription</strong> in the app or through your Google Play Store account.</li>
+    </ul>
+
+    <h2>4. App Permissions Explained</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission / API</th>
+          <th>Purpose</th>
+          <th>Required?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+          <td>Used for Google AdMob (Free edition), UMP consent status, Google Play Billing, and purchase verification checks.</td>
+          <td>Yes (Standard network access)</td>
+        </tr>
+        <tr>
+          <td><code>POST_NOTIFICATIONS</code></td>
+          <td>Used solely to deliver local Recurring Bill Reminders scheduled via Android WorkManager. Notification text omits monetary amounts for privacy.</td>
+          <td>Optional (Android 13+ runtime prompt only if enabled)</td>
+        </tr>
+        <tr>
+          <td><code>com.android.vending.BILLING</code></td>
+          <td>Enables in-app purchases and subscription restoration via Google Play Billing.</td>
+          <td>Included for Premium features</td>
+        </tr>
+        <tr>
+          <td><code>com.google.android.gms.permission.AD_ID</code></td>
+          <td>Used by Google Mobile Ads SDK in the Free edition to serve and measure ads in compliance with Google Play policies.</td>
+          <td>Free edition ads only</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5. Third-Party Service Providers</h2>
+    <p>
+      Depending on whether you use the Free or Premium version, the app relies on the following third-party services:
+    </p>
+    <ul>
+      <li><strong>Google Play Services &amp; Google Play Billing:</strong> <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></li>
+      <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a></li>
+    </ul>
+
+    <h2>6. Data Security, Retention &amp; Deletion</h2>
+    <ul>
+      <li><strong>Security:</strong> Local records remain inside the app's private Android application sandbox, protected by your device's operating system encryption and lockscreen security. Network communications for ads, consent, billing, and verification use HTTPS/TLS.</li>
+      <li><strong>Retention:</strong> Your financial data stays on your device until you delete it.</li>
+      <li><strong>Your Deletion Controls:</strong> You may permanently delete all transactions, budgets, recurring schedules, and savings goals anytime inside the app via <strong>Settings &gt; Delete All Financial Data</strong>, or by uninstalling the application.</li>
+    </ul>
+
+    <h2>7. Children's Privacy</h2>
+    <p>
+      Smart Daily Expense Tracker is a general-audience personal budgeting and financial record-keeping tool and is not
+      directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction). We do not knowingly
+      collect personal information from children. If you believe a child has provided personal data in connection with
+      this app, please contact us so we can assist promptly.
+    </p>
+
+    <h2>8. International Users (GDPR, UK &amp; CCPA/CPRA Rights)</h2>
+    <p>
+      Because financial records are stored locally on your device, you retain full control to export (CSV, PDF, JSON)
+      or erase your records at any time. For advertising data processed by Google AdMob in the EEA, UK, or US states with
+      privacy laws, you may withdraw or modify ad consent anytime via <strong>Settings &gt; Ad Privacy &amp; Consent Options</strong>
+      or through your Google account ad controls.
+    </p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time as features or legal requirements evolve. Any updates will be
+      posted on this page with an updated Effective Date. Continued use of the application after changes take effect
+      signifies acceptance of the revised policy.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      If you have questions about this Privacy Policy, data handling, or your privacy rights, please contact the developer at:<br />
+      <strong>Email:</strong> <a href="mailto:amitmanandhar2020@gmail.com">amitmanandhar2020@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 Smart Daily Expense Tracker. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
